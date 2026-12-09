@@ -1,0 +1,112 @@
+[
+  {
+    "folder": "D1_information_picoCTF2021",
+    "file": "cat.jpg",
+    "bytes": 878136,
+    "sha256": "ab639e3a45a4f76efe104953a77b709e441e0546ec9fb08780e57fe3644d4250",
+    "challenge": "picoCTF 2021 · information",
+    "source_url": "https://github.com/HHousen/PicoCTF-2021/tree/master/Forensics/information",
+    "source_kind": "第三方镜像",
+    "downloaded": "2026-12-01"
+  },
+  {
+    "folder": "D2_Matryoshka-doll_picoCTF2021",
+    "file": "dolls.jpg",
+    "bytes": 651636,
+    "sha256": "265c799d753ff9836b20ca0a61233eb1d098565a84be3a6172aad1144d7bcf90",
+    "challenge": "picoCTF 2021 · Matryoshka doll",
+    "source_url": "https://github.com/HHousen/PicoCTF-2021/tree/master/Forensics/Matryoshka%20doll",
+    "source_kind": "第三方镜像",
+    "downloaded": "2026-12-01"
+  },
+  {
+    "folder": "D3_一叶障目_BJDCTF2020",
+    "file": "一叶障目.rar",
+    "bytes": 418057,
+    "sha256": "2daa399c424ad47c77483a275f2ec6de8ecd713a05e58192d178a6d8d5e3bcfc",
+    "challenge": "BJDCTF2020（BUUCTF 收录为 [BJDCTF2020]一叶障目）",
+    "source_url": "https://github.com/BjdsecCA/BJDCTF2020_January/tree/master/Misc",
+    "source_kind": "官方仓库",
+    "downloaded": "2026-12-01"
+  },
+  {
+    "folder": "D4_St3g0_picoCTF2022",
+    "file": "pico.flag.png",
+    "bytes": 13438,
+    "sha256": "20cd72c0c03a3174d5f3f800b08dad416c0bbf233b06ba4dcaa8d7e5467d3e11",
+    "challenge": "picoCTF 2022 · St3g0",
+    "source_url": "https://github.com/HHousen/PicoCTF-2022/tree/master/Forensics/St3g0",
+    "source_kind": "第三方镜像",
+    "downloaded": "2026-12-01"
+  },
+  {
+    "folder": "D5_Spectre_UTCTF2020",
+    "file": "song.wav",
+    "bytes": 588044,
+    "sha256": "51b709b0cd5018732ae3425412d68316352881651cbcc8f0f27dd46b66987026",
+    "challenge": "UTCTF 2020 · Spectre",
+    "source_url": "https://github.com/utisss/UTCTF-20/tree/master/forensics-spectrogram",
+    "source_kind": "官方仓库",
+    "downloaded": "2026-12-01"
+  },
+  {
+    "folder": "D6_Zero_UTCTF2020",
+    "file": "zero.txt",
+    "bytes": 1952,
+    "sha256": "6f2b763b354ce97ab1684f9f5c7029e63dae50736a143826b11d4e5a691c4b61",
+    "challenge": "UTCTF 2020 · Zero",
+    "source_url": "https://github.com/utisss/UTCTF-20/tree/master/forensics-unicode-zero",
+    "source_kind": "官方仓库",
+    "downloaded": "2026-12-01"
+  },
+  {
+    "folder": "P1_认真你就输了_BJDCTF2020",
+    "file": "认真你就输了.rar",
+    "bytes": 15845,
+    "sha256": "2553cb7f224056933a1fd29f2cd05de907a28c5b5a893298730ec4113a77e4b0",
+    "challenge": "BJDCTF2020（BUUCTF 收录为 [BJDCTF2020]认真你就输了）",
+    "source_url": "https://github.com/BjdsecCA/BJDCTF2020_January/tree/master/Misc",
+    "source_kind": "官方仓库",
+    "downloaded": "2026-12-01"
+  },
+  {
+    "folder": "P2_藏藏藏_BJDCTF2020",
+    "file": "藏藏藏.rar",
+    "bytes": 51852,
+    "sha256": "b63f37115427adfafb779be724d35cc45f066c023f172c542a66998a5ab818b7",
+    "challenge": "BJDCTF2020（BUUCTF 收录为 [BJDCTF2020]藏藏藏）",
+    "source_url": "https://github.com/BjdsecCA/BJDCTF2020_January/tree/master/Misc",
+    "source_kind": "官方仓库",
+    "downloaded": "2026-12-01"
+  },
+  {
+    "folder": "P3_纳尼_BJDCTF2020",
+    "file": "纳尼.rar",
+    "bytes": 20140,
+    "sha256": "0de5242100ff5ccff0ef4c9a10a319ea52656f35b5b1a0738241b8168ca8725c",
+    "challenge": "BJDCTF2020（BUUCTF 收录为 [BJDCTF2020]纳尼）",
+    "source_url": "https://github.com/BjdsecCA/BJDCTF2020_January/tree/master/Misc",
+    "source_kind": "官方仓库",
+    "downloaded": "2026-12-01"
+  },
+  {
+    "folder": "P5_tunn3l-v1s10n_picoCTF2021",
+    "file": "tunn3l_v1s10n",
+    "bytes": 2893454,
+    "sha256": "5bb235b7cf44f3f69d8f06d26d8da999d8aac29e87129b0561cc0c63f7e057bb",
+    "challenge": "picoCTF 2021 · tunn3l v1s10n",
+    "source_url": "https://github.com/HHousen/PicoCTF-2021/tree/master/Forensics/tunn3l%20v1s10n",
+    "source_kind": "第三方镜像",
+    "downloaded": "2026-12-01"
+  },
+  {
+    "folder": "X_Hacker-docx_UTCTF2020",
+    "file": "Hacker.docx",
+    "bytes": 104502,
+    "sha256": "3080de0ce2aec8f542ef227cc6e19ce341921ac77389342c3f67ce7fd17542fa",
+    "challenge": "UTCTF 2020 · The Legend of Hackerman, Pt. 2",
+    "source_url": "https://github.com/utisss/UTCTF-20/tree/master/forensics-docx",
+    "source_kind": "官方仓库",
+    "downloaded": "2026-12-01"
+  }
+]
